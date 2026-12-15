@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#000000">
 <title>Eterna Escala - Presentación</title>
 <meta name="description" content="Defensa de trabajo final: Eterna Escala, un plataformero vertical arcade del estudio The Highest. Austin Ham, grupo 8.">
@@ -89,6 +89,7 @@ section{position:relative;display:flex;flex-direction:column;background:var(--in
 .glow{animation:glow 1s ease-in-out infinite alternate}
 
 html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000}
+#wrap{position:fixed;left:0;top:0;width:100%;height:100%;overflow:hidden;contain:strict}
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
 #stage>section{width:1920px;height:1080px;overflow:hidden;box-sizing:border-box;position:relative;isolation:isolate}
 #stage>section:not(.on){display:none!important}
@@ -108,7 +109,7 @@ html,body{touch-action:manipulation;overscroll-behavior:none;-webkit-tap-highlig
 @media (pointer:fine){#nav,#gira{display:none!important}}
 @media (orientation:portrait){#gira{display:block}#nav{opacity:1;pointer-events:auto}}
 </style></head><body>
-<div id="stage">
+<div id="wrap"><div id="stage">
 <section id="portada" class="cover" lang="es" data-transition="fade" style="padding:150px 128px 0">
 <img loading="lazy" decoding="async" class="bg" src="assets/38c9516d1b50bdf457c1d463cbffe9aa.png" alt=""><div class="shade"></div><div class="frame"></div><div class="frame2"></div><div class="cn" style="left:30px;top:30px"></div><div class="cn" style="left:1870px;top:30px"></div><div class="cn" style="left:30px;top:1030px"></div><div class="cn" style="left:1870px;top:1030px"></div><div style="display:flex;flex-direction:column;align-items:center;text-align:center">
 <p class="eye rise" style="--i:0;letter-spacing:10px">Estudio The Highest</p>
@@ -221,7 +222,7 @@ html,body{touch-action:manipulation;overscroll-behavior:none;-webkit-tap-highlig
 
 </section>
 
-</div>
+</div></div>
 <div id="gira">Girá el celular para verla más grande</div>
 <div id="nav"><button id="pv" type="button" aria-label="Anterior">&#8249;</button><span id="ct"></span><button id="nx" type="button" aria-label="Siguiente">&#8250;</button></div>
 <script>
